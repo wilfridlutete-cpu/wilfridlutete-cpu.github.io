@@ -1,31 +1,31 @@
 {
-  "genere_le": "2026-12-09T14:57:12Z",
-  "total": 7358,
-  "points": 26146,
+  "genere_le": "2026-12-16T13:34:30Z",
+  "total": 7381,
+  "points": 26256,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5606
+    "OpenStreetMap": 5629
   },
   "par_region": {
-    "Bruxelles-Capitale": 1962,
-    "Flandre": 4660,
-    "Wallonie": 736
+    "Bruxelles-Capitale": 1972,
+    "Flandre": 4670,
+    "Wallonie": 739
   },
   "par_classe": {
-    "lente": 1389,
-    "acceleree": 1246,
+    "lente": 1390,
+    "acceleree": 1249,
     "rapide": 223,
-    "inconnue": 4134,
-    "ultra": 366
+    "inconnue": 4151,
+    "ultra": 368
   },
   "par_reseau": {
-    "Non renseigné": 2087,
+    "Non renseigné": 2099,
     "Allego": 1059,
-    "TotalEnergies": 1039,
+    "TotalEnergies": 1043,
     "EnergyVision": 860,
-    "ENGIE Vianeo": 289,
+    "ENGIE Vianeo": 293,
     "Blue Corner": 196,
-    "DATS 24 (Colruyt)": 147,
+    "DATS 24 (Colruyt)": 148,
     "Electra": 120,
     "Lidl": 107,
     "EVBox": 73,
@@ -298,6 +298,7 @@
     "Bruno": 1,
     "Huawei": 1,
     "open  to": 1,
+    "Stad Antwerpen": 1,
     "ETAP": 1,
     "GET": 1,
     "ECOOP 2x DC": 1,
@@ -311,6 +312,7 @@
     "JORICO bv": 1,
     "Boost": 1,
     "Westpark Veurne": 1,
+    "Milence": 1,
     "esa": 1,
     "ores": 1,
     "Ze-Mo": 1,
