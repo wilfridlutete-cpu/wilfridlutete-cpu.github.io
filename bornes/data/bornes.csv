@@ -6235,6 +6235,7 @@ OpenStreetMap,node/14475551691,,,,Non renseigné,Flandre,Assenede,,,,non,inconnu
 OpenStreetMap,node/14489214482,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,44,Vélo,non,,,,permit,,non,,51.034794,3.73214
 OpenStreetMap,node/14489863145,,,Stad Antwerpen,Stad Antwerpen,Flandre,Antwerpen,,,,non,inconnue,,,8,Voiture,oui,,,,yes,,non,,51.16965,4.366602
 OpenStreetMap,node/14492682916,,,Engie,ENGIE Vianeo,Flandre,Bonheiden,,,22.0,non,acceleree,AC,Type 2,4,Voiture,oui,,,,,,non,,51.021471,4.552345
+OpenStreetMap,node/14501703866,,,Bellade,Bellade,Flandre,Putte,,,160.0,non,ultra,DC,CCS,2,Voiture,,,,,,,non,,51.061221,4.657662
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767078
@@ -6924,7 +6925,7 @@ OpenStreetMap,node/11512511647,,DATS 24,DATS 24,DATS 24 (Colruyt),Wallonie,Nivel
 OpenStreetMap,node/11549414825,,,,Non renseigné,Wallonie,Daverdisse,,,,non,inconnue,,,2,Voiture,oui,,Carte bancaire,,yes,,non,,50.001112,5.018206
 OpenStreetMap,node/11564043282,,,,Non renseigné,Wallonie,Namur,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.461799,4.879343
 OpenStreetMap,node/11581652315,,,,Non renseigné,Wallonie,Fléron,,,,non,inconnue,,,2,Vélo,non,,,,yes,,non,,50.613962,5.681812
-OpenStreetMap,node/11585466820,,,DATS 24,DATS 24 (Colruyt),Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.588184,4.911954
+OpenStreetMap,node/11585466820,,,DATS 24,DATS 24 (Colruyt),Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.588208,4.911968
 OpenStreetMap,node/11591753482,,,,Non renseigné,Wallonie,Durbuy,,,,non,inconnue,,,4,Voiture,,,,,customers,,non,,50.376753,5.591529
 OpenStreetMap,node/11597790010,,,,Non renseigné,Wallonie,Hamois,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.358111,5.173801
 OpenStreetMap,node/11597860239,,DATS 24,DATS 24,DATS 24 (Colruyt),Wallonie,Rebecq,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,Carte bancaire,,permissive,,non,,50.657309,4.164955
@@ -7295,6 +7296,9 @@ OpenStreetMap,node/14468158406,,Proxy Delhaize Ohey,Enersol,Enersol,Wallonie,Ohe
 OpenStreetMap,node/14481065701,,,,Non renseigné,Wallonie,Flémalle,,,,non,inconnue,AC,Prise domestique,2,Voiture|Vélo,,,,,,,non,,50.580794,5.426817
 OpenStreetMap,node/14492125452,,,,Non renseigné,Wallonie,Amay,,,,non,inconnue,,,,Vélo,non,,,,,,non,,50.548425,5.31848
 OpenStreetMap,node/14492125453,,,,Non renseigné,Wallonie,Amay,,,,non,inconnue,,,,Vélo,non,,,,,,non,,50.548426,5.318485
+OpenStreetMap,node/14497642082,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.492177,5.09285
+OpenStreetMap,node/14497642083,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.492141,5.092863
+OpenStreetMap,node/14501263059,,,ThePluginCompany,ThePluginCompany,Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.587277,4.911585
 OpenStreetMap,way/467642349,,,Alfen,Alfen,Wallonie,Villers-la-Ville,,,,non,inconnue,,,2,Voiture,oui,,Carte bancaire,,yes,,non,,50.576294,4.530271
 OpenStreetMap,way/519886100,,,Ville de Mons,Ville de Mons,Wallonie,Mons,,,,non,inconnue,,,2,Voiture,,,,,yes,,non,,50.439767,3.963572
 OpenStreetMap,way/537391924,,,,Non renseigné,Wallonie,Saint-Nicolas,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.645969,5.524703
