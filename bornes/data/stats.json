@@ -1,32 +1,32 @@
 {
-  "genere_le": "2026-12-22T08:58:11Z",
-  "total": 7388,
-  "points": 26288,
+  "genere_le": "2026-12-24T08:49:10Z",
+  "total": 7395,
+  "points": 26320,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5636
+    "OpenStreetMap": 5643
   },
   "par_region": {
-    "Bruxelles-Capitale": 1972,
-    "Flandre": 4674,
-    "Wallonie": 742
+    "Bruxelles-Capitale": 1973,
+    "Flandre": 4678,
+    "Wallonie": 744
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1250,
     "rapide": 223,
-    "inconnue": 4156,
-    "ultra": 369
+    "inconnue": 4159,
+    "ultra": 373
   },
   "par_reseau": {
     "Non renseigné": 2102,
     "Allego": 1059,
-    "TotalEnergies": 1045,
+    "TotalEnergies": 1046,
     "EnergyVision": 860,
     "ENGIE Vianeo": 293,
     "Blue Corner": 196,
     "DATS 24 (Colruyt)": 148,
-    "Electra": 120,
+    "Electra": 123,
     "Lidl": 107,
     "EVBox": 73,
     "Mobility Plus": 52,
@@ -36,7 +36,7 @@
     "IONITY": 42,
     "D’Ieteren Energy": 41,
     "Tesla": 41,
-    "Sparki": 40,
+    "Sparki": 41,
     "Smappee": 37,
     "Q8": 37,
     "Blink Charging": 35,
@@ -47,12 +47,12 @@
     "Interparking": 23,
     "ChargePoint": 22,
     "EnergyDrive": 20,
+    "Alfen": 19,
     "Aldi": 19,
     "Optiload": 18,
     "Ecotap": 18,
     "Powerdot": 18,
     "STIB/MIVB": 18,
-    "Alfen": 18,
     "Eneco": 17,
     "PowerGo": 16,
     "Optimile": 14,
@@ -131,6 +131,7 @@
     "Proximus": 2,
     "Threeforce Charging Station": 2,
     "Bio-Planet": 2,
+    "Threeforce": 2,
     "Biebuyck": 2,
     "Ministry of Solar": 2,
     "Villa Servais": 2,
@@ -237,7 +238,6 @@
     "alligio": 1,
     "GC De Bosuil": 1,
     "Gemeente Lubbeek": 1,
-    "Threeforce": 1,
     "Stad Bilzen": 1,
     "Spelsberg": 1,
     "Wallbox": 1,
