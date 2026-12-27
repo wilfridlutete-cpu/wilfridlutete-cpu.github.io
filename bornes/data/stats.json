@@ -1,21 +1,21 @@
 {
-  "genere_le": "2026-12-26T08:37:04Z",
-  "total": 7397,
-  "points": 26322,
+  "genere_le": "2026-12-27T08:46:07Z",
+  "total": 7398,
+  "points": 26323,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5645
+    "OpenStreetMap": 5646
   },
   "par_region": {
     "Bruxelles-Capitale": 1973,
-    "Flandre": 4681,
+    "Flandre": 4682,
     "Wallonie": 743
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1251,
     "rapide": 223,
-    "inconnue": 4160,
+    "inconnue": 4161,
     "ultra": 373
   },
   "par_reseau": {
@@ -299,6 +299,7 @@
     "Huawei": 1,
     "open  to": 1,
     "Stad Antwerpen": 1,
+    "fiets-o-maat station waar snacks en drinks en bandenherstelkits te verkrijgen zijn mits betaling": 1,
     "ETAP": 1,
     "GET": 1,
     "ECOOP 2x DC": 1,
