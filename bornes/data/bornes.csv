@@ -1994,7 +1994,7 @@ OpenStreetMap,node/3250023861,,,,Non renseigné,Flandre,Blankenberge,,,,non,inco
 OpenStreetMap,node/3250023866,,,Allego,Allego,Flandre,Blankenberge,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,yes,24/7,oui,,51.313688,3.132444
 OpenStreetMap,node/3546336766,,,,Non renseigné,Flandre,Voeren,,,,non,inconnue,,,1,Voiture|Vélo,oui,,,,,,non,,50.751398,5.875836
 OpenStreetMap,node/3808723774,,Lidl Mariakerke,Lidl,Lidl,Flandre,Gent,,,50.0,non,rapide,DC,Type 2|CCS|CHAdeMO,2,Voiture,oui,,,non,customers,,non,,51.074558,3.681011
-OpenStreetMap,node/3808726025,,,Blue Corner,Blue Corner,Flandre,Gent,,,,non,inconnue,,,,Vélo,,,,,,,non,,51.049396,3.70531
+OpenStreetMap,node/3808726025,,,Blue Corner,Blue Corner,Flandre,Gent,,,,non,inconnue,,,,Vélo,,,,,,,non,,51.049499,3.70505
 OpenStreetMap,node/3839807857,,,Bluecorner,Blue Corner,Flandre,Oudenaarde,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,yes,24/7,oui,,50.838751,3.604824
 OpenStreetMap,node/3839807859,,,Bluecorner,Blue Corner,Flandre,Oudenaarde,,,,non,inconnue,AC,Prise domestique,6,Vélo,oui,,,,yes,24/7,oui,,50.838915,3.604993
 OpenStreetMap,node/3933514276,,EVA Stabroek,BlueCorner - EVA,Blue Corner,Flandre,Stabroek,,,,non,inconnue,,,2,Voiture|Vélo,,,,,,,non,,51.330003,4.362741
@@ -3104,7 +3104,7 @@ OpenStreetMap,node/9779884717,,,,Non renseigné,Flandre,Leuven,,,,non,inconnue,,
 OpenStreetMap,node/9780903883,,,Smoov,Smoov,Flandre,Tielt,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,Badge RFID,,yes,24/7,oui,,50.990965,3.331006
 OpenStreetMap,node/9782121378,,,Allego,Allego,Flandre,Hasselt,,,11.0,non,lente,AC,Type 2,2,Voiture,oui,,,,yes,,non,,50.917493,5.251108
 OpenStreetMap,node/9787428303,,,,Non renseigné,Flandre,Heuvelland,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.785628,2.88282
-OpenStreetMap,node/9788256984,,Oplaadstation Allego,Allego,Allego,Flandre,Mesen,Kerkstraat - Rue de l'Eglise 3,,,non,inconnue,,,,Voiture,,,,,,24/7,oui,,50.763877,2.898518
+OpenStreetMap,node/9788256984,,Oplaadstation Allego,Allego,Allego,Flandre,Mesen,Kerkstraat - Rue de l'Eglise 3,,,non,inconnue,AC,Type 2,,Voiture,,,,,yes,24/7,oui,,50.763877,2.898518
 OpenStreetMap,node/9790487626,,,,Non renseigné,Flandre,Bocholt,,,,non,inconnue,,,,Vélo,,,,,,,non,,51.153984,5.559328
 OpenStreetMap,node/9791817572,,,,Non renseigné,Flandre,Sint-Pieters-Leeuw,,,,non,inconnue,AC,Type 2,2,Voiture,,,,,customers,,non,,50.807133,4.300682
 OpenStreetMap,node/9792312914,,,,Non renseigné,Flandre,Kortenaken,,,,non,inconnue,AC,Prise domestique,,Vélo,,,,,,,non,,50.914303,5.003175
@@ -4995,8 +4995,8 @@ OpenStreetMap,node/12700652959,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,
 OpenStreetMap,node/12700652960,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.093462,3.765011
 OpenStreetMap,node/12700652961,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.093526,3.764984
 OpenStreetMap,node/12702190080,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,yes,24/7,oui,,51.044758,3.701845
-OpenStreetMap,node/12702195223,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.046984,3.695514
-OpenStreetMap,node/12702200799,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.046979,3.695459
+OpenStreetMap,node/12702195223,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,private,,non,,51.046963,3.695506
+OpenStreetMap,node/12702200799,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.04695,3.69544
 OpenStreetMap,node/12703057606,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.097096,3.761959
 OpenStreetMap,node/12703520290,,,Total Energies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.058499,3.727359
 OpenStreetMap,node/12703723395,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.061498,3.708423
@@ -6243,9 +6243,13 @@ OpenStreetMap,node/14508683502,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non
 OpenStreetMap,node/14511726817,,,,Non renseigné,Flandre,Kruisem,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.925083,3.552811
 OpenStreetMap,node/14515518582,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,yes,,non,,51.051456,3.75403
 OpenStreetMap,node/14518309125,,,TotalEnergies,TotalEnergies,Flandre,Meise,,,22.0,non,acceleree,AC,Type 2,2,Voiture,oui,,,,,,non,,50.935916,4.329147
-OpenStreetMap,node/14521752801,,Total Energies Oplaadstation,Total Energies,TotalEnergies,Flandre,Mesen,Omtrek Kerk - Contour Eglise 2,,,non,inconnue,,,,Voiture,,,,,,24/7,oui,,50.764456,2.899525
+OpenStreetMap,node/14521752801,,Total Energies Oplaadstation,Total Energies,TotalEnergies,Flandre,Mesen,Omtrek Kerk - Contour Eglise 2,,,non,inconnue,AC,Type 2,,Voiture,,,,,yes,24/7,oui,,50.764456,2.899525
 OpenStreetMap,node/14521764402,,Total Energies oplaadstation,Total Energies,TotalEnergies,Flandre,Mesen,Markt - Place 24,,,non,inconnue,,,,Voiture,,,,,,24/7,oui,,50.765181,2.897677
 OpenStreetMap,node/14522749010,,,fiets-o-maat station waar snacks en drinks en bandenherstelkits te verkrijgen zijn mits betaling,fiets-o-maat station waar snacks en drinks en bandenherstelkits te verkrijgen zijn mits betaling,Flandre,Leopoldsburg,,,,non,inconnue,,,,Vélo,non,,Sans identification,,permissive,,non,,51.103482,5.24936
+OpenStreetMap,node/14525383906,,,,Non renseigné,Flandre,Lendelede,,,,non,inconnue,,,1,Voiture,,,,,,,non,,50.887301,3.245401
+OpenStreetMap,node/14525383907,,,,Non renseigné,Flandre,Lendelede,,,,non,inconnue,,,1,Voiture,,,,,,,non,,50.8873,3.245455
+OpenStreetMap,node/14525383908,,,,Non renseigné,Flandre,Lendelede,,,,non,inconnue,,,1,Voiture,,,,,,,non,,50.8873,3.245541
+OpenStreetMap,node/14526851633,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,,,non,,51.04939,3.705346
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767078
