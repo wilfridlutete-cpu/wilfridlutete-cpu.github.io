@@ -1966,6 +1966,7 @@ OpenStreetMap,node/14361485770,,,Engie,ENGIE Vianeo,Bruxelles-Capitale,Auderghem
 OpenStreetMap,node/14377641677,,,,Non renseigné,Bruxelles-Capitale,Bruxelles,,,,non,inconnue,DC,CCS,6,Voiture,oui,,,,yes,24/7,oui,,50.898649,4.340423
 OpenStreetMap,node/14455938902,,,TotalEnergies,TotalEnergies,Bruxelles-Capitale,Woluwe-Saint-Lambert,,,,non,inconnue,AC,Type 2,,Voiture,,,,,,,non,,50.840947,4.427716
 OpenStreetMap,node/14458354367,,,,Non renseigné,Bruxelles-Capitale,Bruxelles,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,,,non,,50.860377,4.350234
+OpenStreetMap,node/14528327916,,,TotalEnergies,TotalEnergies,Bruxelles-Capitale,Saint-Gilles,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.828823,4.350306
 OpenStreetMap,way/1321577876,,,EnergyDrive,EnergyDrive,Bruxelles-Capitale,Watermael-Boitsfort,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,,24/7,oui,,50.804191,4.428083
 OpenStreetMap,way/1355092336,,,Fastned,Fastned,Bruxelles-Capitale,Bruxelles,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.838163,4.360393
 OpenStreetMap,way/1424147440,,,,Non renseigné,Bruxelles-Capitale,Watermael-Boitsfort,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,50.798535,4.417591
@@ -3438,7 +3439,7 @@ OpenStreetMap,node/10002206253,,,DATS24,DATS 24 (Colruyt),Flandre,Halle,,,22.0,n
 OpenStreetMap,node/10010026882,,,bluecorner,Blue Corner,Flandre,Brugge,,,,non,inconnue,AC,Type 2,2,Voiture,,,,,,,non,,51.205649,3.242588
 OpenStreetMap,node/10010026883,,,bluecorner,Blue Corner,Flandre,Brugge,,,,non,inconnue,AC,Type 2,2,Voiture,,,,,,,non,,51.205609,3.24255
 OpenStreetMap,node/10011994341,,,,Non renseigné,Flandre,Brugge,,,,non,inconnue,,,3,Voiture,oui,,,,yes,,non,,51.220235,3.213696
-OpenStreetMap,node/10025795859,,,,Non renseigné,Flandre,Kortrijk,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.826941,3.265638
+OpenStreetMap,node/10025795859,,,,Non renseigné,Flandre,Kortrijk,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,50.826941,3.265638
 OpenStreetMap,node/10027741655,,,Allego,Allego,Flandre,Aartselaar,,,11.0,non,lente,AC,Type 2,2,Voiture,oui,,Application,,,,non,,51.137961,4.401099
 OpenStreetMap,node/10031065377,,,,Non renseigné,Flandre,Sint-Pieters-Leeuw,,,,non,inconnue,AC,Prise domestique,2,Voiture|Vélo,,,,,,,non,,50.783779,4.276111
 OpenStreetMap,node/10043715219,,,Blue Corner,Blue Corner,Flandre,Brecht,,,,non,inconnue,,,2,Voiture,,,,,yes,24/7,oui,,51.350521,4.675324
@@ -6250,6 +6251,8 @@ OpenStreetMap,node/14525383906,,,,Non renseigné,Flandre,Lendelede,,,,non,inconn
 OpenStreetMap,node/14525383907,,,,Non renseigné,Flandre,Lendelede,,,,non,inconnue,,,1,Voiture,,,,,,,non,,50.8873,3.245455
 OpenStreetMap,node/14525383908,,,,Non renseigné,Flandre,Lendelede,,,,non,inconnue,,,1,Voiture,,,,,,,non,,50.8873,3.245541
 OpenStreetMap,node/14526851633,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,,,non,,51.04939,3.705346
+OpenStreetMap,node/14528753478,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,yes,,non,,51.147981,3.811981
+OpenStreetMap,node/14528753479,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,yes,,non,,51.147995,3.81204
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767078
@@ -6603,8 +6606,8 @@ OpenStreetMap,way/1569168264,,Oostende - Delhaize Hazegras,Electra,Electra,Fland
 OpenStreetMap,way/1569168265,,Oostende - Delhaize Hazegras,Electra,Electra,Flandre,Oostende,,,150.0,non,ultra,DC,CCS,2,Voiture,oui,,,,,,non,,51.226765,2.921775
 OpenStreetMap,way/1569168273,,Ieper - Delhaize,Electra,Electra,Flandre,Ieper,,,200.0,non,ultra,DC,CCS,6,Voiture,oui,,Sans identification,,,,non,,50.852797,2.874555
 OpenStreetMap,way/1569168274,,Ieper - Delhaize,Electra,Electra,Flandre,Ieper,,,400.0,non,ultra,DC,CCS|CHAdeMO,2,Voiture,oui,,Sans identification,,,,non,,50.85272,2.874574
-OpenStreetMap,way/1569169637,,Kortrijk - Delhaize Kortrijk-Noord,Electra,Electra,Flandre,Kortrijk,,,200.0,non,ultra,DC,CCS,6,Voiture,oui,,Sans identification,,,,non,,50.83239,3.276791
-OpenStreetMap,way/1569169638,,Kortrijk - Delhaize Kortrijk-Noord,Electra,Electra,Flandre,Kortrijk,,,400.0,non,ultra,DC,CCS,2,Voiture,oui,,Sans identification,,,,non,,50.832332,3.276619
+OpenStreetMap,way/1569169637,,Kortrijk - Delhaize Kortrijk-Noord,Electra,Electra,Flandre,Kortrijk,,,200.0,non,ultra,DC,CCS,6,Voiture,oui,,Sans identification,,customers,,non,,50.83239,3.276791
+OpenStreetMap,way/1569169638,,Kortrijk - Delhaize Kortrijk-Noord,Electra,Electra,Flandre,Kortrijk,,,400.0,non,ultra,DC,CCS,2,Voiture,oui,,Sans identification,,customers,,non,,50.832332,3.276619
 OpenStreetMap,way/1569173110,,Oudenaarde - Delhaize,Electra,Electra,Flandre,Oudenaarde,,,150.0,non,ultra,DC,CCS,4,Voiture,oui,,Sans identification,,,,non,,50.842811,3.598135
 OpenStreetMap,way/1569173111,,Oudenaarde - Delhaize,Electra,Electra,Flandre,Oudenaarde,,,400.0,non,ultra,DC,CCS,2,Voiture,oui,,Sans identification,,,,non,,50.842728,3.598136
 OpenStreetMap,way/1569173113,,Ronse - Delhaize,Electra,Electra,Flandre,Ronse,,,150.0,non,ultra,DC,CCS,4,Voiture,oui,,Sans identification,,,,non,,50.749423,3.594958
