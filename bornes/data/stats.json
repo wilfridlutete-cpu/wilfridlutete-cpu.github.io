@@ -1,25 +1,25 @@
 {
-  "genere_le": "2026-12-29T09:28:33Z",
-  "total": 7405,
-  "points": 26335,
+  "genere_le": "2026-12-30T09:17:19Z",
+  "total": 7406,
+  "points": 26336,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5653
+    "OpenStreetMap": 5654
   },
   "par_region": {
     "Bruxelles-Capitale": 1974,
     "Flandre": 4688,
-    "Wallonie": 743
+    "Wallonie": 744
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1251,
     "rapide": 223,
-    "inconnue": 4168,
+    "inconnue": 4169,
     "ultra": 373
   },
   "par_reseau": {
-    "Non renseigné": 2104,
+    "Non renseigné": 2105,
     "Allego": 1060,
     "TotalEnergies": 1053,
     "EnergyVision": 860,

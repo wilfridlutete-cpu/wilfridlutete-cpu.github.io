@@ -1428,7 +1428,7 @@ Bruxelles Mobilité,node/10778773477,9e3109c8-a5f6-11ed-822c-42010aa40fdb,,Energ
 Bruxelles Mobilité,,022d4dec-a7b4-11ed-9e5c-42010aa40fe6,,TotalEnergies,TotalEnergies,Bruxelles-Capitale,Bruxelles,,Voirie,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8501,4.3677
 Bruxelles Mobilité,node/12055865298,1b7a5730-a101-11ee-a704-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Schaerbeek,,,7.4,oui,lente,AC,Type 2,2,Voiture,oui,,,,,,non,,50.8497,4.3989
 Bruxelles Mobilité,,2dc0a434-2669-11ee-b6e7-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Ixelles,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.816,4.3829
-Bruxelles Mobilité,node/11378269560,bb080070-597d-11ee-8b85-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Jette,,,22.0,oui,acceleree,AC,Type 2,2,Voiture,oui,,,,,,non,,50.8766,4.3225
+Bruxelles Mobilité,node/11378269560,bb080070-597d-11ee-8b85-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Jette,,,22.0,oui,acceleree,AC,Type 2,2,Voiture,oui,,,,yes,,non,,50.8766,4.3225
 Bruxelles Mobilité,,a6134e9e-1da4-11f0-97c8-42010aa40043,,Blink Charging,Blink Charging,Bruxelles-Capitale,Saint-Gilles,,,22.0,oui,acceleree,AC,Type 2,81,Voiture,,,,,,,non,,50.8345,4.3329
 Bruxelles Mobilité,node/11586774198,8e2acdfe-7f98-11ed-8dc7-42010aa40074,,EnergyVision,EnergyVision,Bruxelles-Capitale,Schaerbeek,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8668,4.3931
 Bruxelles Mobilité,,4bdfe2b6-e942-11ea-9da7-42010a840014,,TotalEnergies,TotalEnergies,Bruxelles-Capitale,Ixelles,,Voirie,22.0,oui,acceleree,AC,Type 2,2,Voiture,,,,,,,non,,50.8145,4.3792
@@ -3730,7 +3730,7 @@ OpenStreetMap,node/10700603535,,Fastned Carpool Kontich,Fastned,Fastned,Flandre,
 OpenStreetMap,node/10702137843,,,Blue Corner,Blue Corner,Flandre,Dendermonde,,,,non,inconnue,,,,Vélo,oui,,,,yes,24/7,oui,,51.028929,4.099625
 OpenStreetMap,node/10705006445,,,,Non renseigné,Flandre,Sint-Martens-Latem,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.004079,3.603408
 OpenStreetMap,node/10705006446,,,,Non renseigné,Flandre,Sint-Martens-Latem,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.003976,3.603285
-OpenStreetMap,node/10712116136,,,,Non renseigné,Flandre,Leuven,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.87023,4.697812
+OpenStreetMap,node/10712116136,,,,Non renseigné,Flandre,Leuven,,,,non,inconnue,,,2,Voiture,,,,,yes,,non,,50.87023,4.697812
 OpenStreetMap,node/10712526061,,,Allego,Allego,Flandre,Kaprijke,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.183029,3.640482
 OpenStreetMap,node/10718722630,,,Blue Corner,Blue Corner,Flandre,Lubbeek,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.89738,4.827094
 OpenStreetMap,node/10728417718,,,alligio,alligio,Flandre,Kontich,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.14173,4.450851
@@ -4482,7 +4482,7 @@ OpenStreetMap,node/12110881615,,,,Non renseigné,Flandre,Lokeren,,,,non,inconnue
 OpenStreetMap,node/12110881616,,,,Non renseigné,Flandre,Lokeren,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.105599,3.983645
 OpenStreetMap,node/12111950178,,,,Non renseigné,Flandre,Antwerpen,,,,non,inconnue,,,,Voiture,oui,,,,yes,,non,,51.249195,4.454803
 OpenStreetMap,node/12111996727,,TotalEnergies,TotalEnergies,TotalEnergies,Flandre,Antwerpen,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,yes,,non,,51.247745,4.459202
-OpenStreetMap,node/12112008821,,,DATS 24,DATS 24 (Colruyt),Flandre,Antwerpen,,,,non,inconnue,,,2,Voiture,oui,,,non,customers,Mo-Th 08:30-20:00; Fr 08:30-21:00; Sa 08:30-20:00; PH off,non,,51.248664,4.455739
+OpenStreetMap,node/12112008821,,,DATS 24,DATS 24 (Colruyt),Flandre,Antwerpen,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,non,customers,Mo-Th 08:00-20:00; Fr 08:00-20:00; Sa 08:00-20:00; PH off,non,,51.248664,4.455739
 OpenStreetMap,node/12112022756,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,yes,24/7,oui,,51.062313,3.749733
 OpenStreetMap,node/12112042081,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,yes,24/7,oui,,51.062223,3.749651
 OpenStreetMap,node/12112929774,,,Q8,Q8,Flandre,Destelbergen,,,,non,inconnue,DC,CCS,2,Voiture,oui,,,,yes,,non,,51.051966,3.760884
@@ -7318,6 +7318,7 @@ OpenStreetMap,node/14497642082,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnu
 OpenStreetMap,node/14497642083,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.492141,5.092863
 OpenStreetMap,node/14501263059,,,ThePluginCompany,ThePluginCompany,Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.587277,4.911585
 OpenStreetMap,node/14516170017,,,Threeforce,Threeforce,Wallonie,Bullange,,,,non,inconnue,,,2,Voiture,,,,,yes,,non,,50.397409,6.237776
+OpenStreetMap,node/14532504349,,,,Non renseigné,Wallonie,Floreffe,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.428505,4.716594
 OpenStreetMap,way/467642349,,,Alfen,Alfen,Wallonie,Villers-la-Ville,,,,non,inconnue,,,2,Voiture,oui,,Carte bancaire,,yes,,non,,50.576294,4.530271
 OpenStreetMap,way/519886100,,,Ville de Mons,Ville de Mons,Wallonie,Mons,,,,non,inconnue,,,2,Voiture,,,,,yes,,non,,50.439767,3.963572
 OpenStreetMap,way/537391924,,,,Non renseigné,Wallonie,Saint-Nicolas,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.645969,5.524703
