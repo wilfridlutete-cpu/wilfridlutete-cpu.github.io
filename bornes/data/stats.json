@@ -1,14 +1,14 @@
 {
-  "genere_le": "2026-12-30T09:17:19Z",
-  "total": 7406,
-  "points": 26336,
+  "genere_le": "2026-12-31T09:20:59Z",
+  "total": 7407,
+  "points": 26348,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5654
+    "OpenStreetMap": 5655
   },
   "par_region": {
     "Bruxelles-Capitale": 1974,
-    "Flandre": 4688,
+    "Flandre": 4689,
     "Wallonie": 744
   },
   "par_classe": {
@@ -16,7 +16,7 @@
     "acceleree": 1251,
     "rapide": 223,
     "inconnue": 4169,
-    "ultra": 373
+    "ultra": 374
   },
   "par_reseau": {
     "Non renseigné": 2105,
@@ -30,7 +30,7 @@
     "Lidl": 107,
     "EVBox": 73,
     "Mobility Plus": 52,
-    "Shell Recharge": 48,
+    "Shell Recharge": 49,
     "Mobiflow": 47,
     "Fastned": 44,
     "IONITY": 42,

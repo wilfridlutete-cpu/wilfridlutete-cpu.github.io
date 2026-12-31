@@ -5294,7 +5294,7 @@ OpenStreetMap,node/13108986781,,,EnergyVision,EnergyVision,Flandre,Olen,,,,non,i
 OpenStreetMap,node/13109007201,,,,Non renseigné,Flandre,Olen,,,,non,inconnue,AC,Prise domestique,2,Vélo,non,,Sans identification,,yes,24/7,oui,,51.151261,4.904829
 OpenStreetMap,node/13109085321,,,,Non renseigné,Flandre,Zottegem,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.872919,3.806842
 OpenStreetMap,node/13110083630,,,Bellade,Bellade,Flandre,Nijlen,,,,non,inconnue,,,2,Voiture,,,,,unknown,,non,,51.165128,4.695265
-OpenStreetMap,node/13112284403,,,,Non renseigné,Flandre,Antwerpen,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.265233,4.462423
+OpenStreetMap,node/13112284403,,,,Non renseigné,Flandre,Antwerpen,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.265233,4.462423
 OpenStreetMap,node/13112284404,,,,Non renseigné,Flandre,Antwerpen,,,,non,inconnue,,,,Voiture,,,,,,,non,,51.267039,4.462502
 OpenStreetMap,node/13114194324,,,TotalEnergies,TotalEnergies,Flandre,Halle,,,22.0,non,acceleree,AC,Type 2,2,Voiture,oui,,,,,,non,,50.712712,4.257586
 OpenStreetMap,node/13114201213,,,TotalEnergies,TotalEnergies,Flandre,Halle,,,22.0,non,acceleree,AC,Type 2,2,Voiture,oui,,,,,,non,,50.719658,4.258528
@@ -6661,6 +6661,7 @@ OpenStreetMap,way/1594054548,,,DATS 24,DATS 24 (Colruyt),Flandre,Lommel,,,320.0,
 OpenStreetMap,way/1595805856,,,,Non renseigné,Flandre,Erpe-Mere,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.930244,3.960076
 OpenStreetMap,way/1596667754,,,Electra,Electra,Flandre,Overijse,,,400.0,non,ultra,DC,CCS,8,Voiture,oui,,,,,,non,,50.78506,4.502089
 OpenStreetMap,way/1596667755,,Sparki Overijse,Sparki,Sparki,Flandre,Overijse,,,600.0,non,ultra,DC,CCS,4,Voiture,oui,,,,,,non,,50.789225,4.493106
+OpenStreetMap,way/1598670503,,EV REDEVCO GRIMBERGEN,Shell Recharge,Shell Recharge,Flandre,Grimbergen,,,150.0,non,ultra,DC,Type 2|CCS,12,Voiture,oui,,,,,,non,,50.937977,4.356619
 OpenStreetMap,node/3002112311,,Nivelles-Sud Supercharger,Tesla,Tesla,Wallonie,Nivelles,Chaussée de Mons 22,,150.0,non,ultra,DC,CCS|Tesla,12,Voiture,oui,,,non,customers,24/7,oui,,50.588808,4.308028
 OpenStreetMap,node/3470476488,,,ZE-MO,ZE-MO,Wallonie,Viroinval,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.074039,4.548029
 OpenStreetMap,node/3478789457,,e-mobile,esa,esa,Wallonie,Ellezelles,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.694617,3.721798
