@@ -3787,7 +3787,7 @@ OpenStreetMap,node/10852783207,,,,Non renseigné,Flandre,Herzele,,,,non,inconnue
 OpenStreetMap,node/10853528405,,,Allego,Allego,Flandre,Beveren-Kruibeke-Zwijndrecht,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.222939,4.273548
 OpenStreetMap,node/10856000692,,,Lidl,Lidl,Flandre,Genk,,,50.0,non,rapide,DC,Type 2|CCS,2,Voiture,,,,,,,non,,50.963629,5.469556
 OpenStreetMap,node/10856000693,,,Threeforce,Threeforce,Flandre,Genk,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.96322,5.471158
-OpenStreetMap,node/10856000694,,,Allego,Allego,Flandre,Genk,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.964494,5.484636
+OpenStreetMap,node/10856000694,,,Allego,Allego,Flandre,Genk,,,,non,inconnue,,,2,Voiture,,,,,yes,,non,,50.964494,5.484636
 OpenStreetMap,node/10856000695,,,Allego,Allego,Flandre,Genk,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.964352,5.494237
 OpenStreetMap,node/10856000696,,,Allego,Allego,Flandre,Genk,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.96372,5.49907
 OpenStreetMap,node/10856000697,,,Allego,Allego,Flandre,Genk,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.966357,5.50136
@@ -7112,7 +7112,7 @@ OpenStreetMap,node/12843549261,,,,Non renseigné,Wallonie,Eupen,,,,non,inconnue,
 OpenStreetMap,node/12873422908,,,DATS 24,DATS 24 (Colruyt),Wallonie,Amay,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.556681,5.30575
 OpenStreetMap,node/12875647170,,,,Non renseigné,Wallonie,Saint-Vith,,,,non,inconnue,AC,Prise domestique,3,Vélo,non,,,,yes,,non,,50.297169,6.062327
 OpenStreetMap,node/12884450023,,,Aldi,Aldi,Wallonie,Mons,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.452733,3.978197
-OpenStreetMap,node/12896867833,,,,Non renseigné,Wallonie,Raeren,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.678896,6.120978
+OpenStreetMap,node/12896867833,,,,Non renseigné,Wallonie,Raeren,,,,non,inconnue,,,,Voiture|Vélo,,,,,yes,,non,,50.678896,6.120978
 OpenStreetMap,node/12943522603,,,Fastned,Fastned,Wallonie,Couvin,,,,non,inconnue,DC,CHAdeMO|CCS1,12,Voiture,oui,,,,yes,24/7,oui,,50.069185,4.504098
 OpenStreetMap,node/12965892327,,,,Non renseigné,Wallonie,Bastogne,,,,non,inconnue,,,,Vélo,non,,,,,,non,,50.059297,5.813685
 OpenStreetMap,node/12978184752,,,Bike Energie,Bike Energie,Wallonie,Daverdisse,,,,non,inconnue,AC,Prise domestique,2,Vélo,non,,,,yes,,non,,49.98638,5.071431
